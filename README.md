@@ -23,7 +23,7 @@ The MediaPipe hand model (`models/hand_landmarker.task`) is downloaded automatic
 ## Run
 
 ```bash
-python app/asl_webcam.py
+ .\.venv\Scripts\python.exe app/asl_webcam.py 
 ```
 
 Press **q** to quit.
