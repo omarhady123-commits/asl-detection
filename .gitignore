@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+data/cache/
+*.npz
+models/hand_landmarker.task
+.env
+*.key
+*.pem
+.DS_Store
+Thumbs.db
